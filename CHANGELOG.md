@@ -1,5 +1,13 @@
 # Lịch sử phiên bản BGTube
 
+## v0.2.1
+
+### Thay đổi chính
+- **Khắc phục lỗi phát nền mượt mà hơn**:
+  - Sửa lỗi thanh tiến trình video bị phát lại từ `0s` khi ẩn ứng dụng về màn hình chính, giữ mạch phát liền mạch khi chuyển nền và mở lại ứng dụng.
+- **Tùy chọn Chất lượng video trong Cài đặt**:
+  - Thêm mục chọn **Chất lượng video** trong **Cài đặt**, cho phép chọn giữa **Tự động (Mặc định)** theo trình phát hoặc **Ưu tiên độ nét cao (tới 1080p)** theo tốc độ mạng.
+
 ## v0.2.0
 
 ### Tính năng chính
