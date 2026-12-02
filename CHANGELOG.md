@@ -1,5 +1,16 @@
 # Lịch sử phiên bản BGTube
 
+## v0.3.0
+
+### Tính năng & cải tiến mới
+- **Giao diện Cài đặt mới, gọn đẹp và dễ dùng bằng 1 tay**: Sắp xếp lại theo từng nhóm rõ ràng với nút bật/tắt trực quan, thao tác thoải mái ở nửa dưới màn hình.
+- **Điều khiển phát nhạc tiện lợi trên màn hình khóa & tai nghe**: Hiển thị tên video, ảnh bìa cùng các nút chuyển bài trước/sau, tạm dừng ngay trên thanh thông báo, màn hình khóa, tai nghe Bluetooth và phím vô lăng.
+- **Tự dừng khi rút tai nghe**: Tự động tạm dừng ngay khi rút tai nghe hoặc ngắt Bluetooth, tránh phát bất ngờ ra loa ngoài.
+- **Vuốt chỉnh sáng/âm lượng & Khóa chạm toàn màn hình**: Khi xem toàn màn hình, vuốt dọc bên trái để chỉnh độ sáng, bên phải để chỉnh âm lượng; thêm nút khóa chạm để tránh bấm nhầm khi nằm xem hoặc đưa trẻ nhỏ xem.
+- **Chủ động bật/tắt theo nhu cầu**: Thêm mục **Điều khiển & Thông báo** trong Cài đặt để bạn tùy ý bật/tắt từng tính năng trên.
+- **Xem nhanh điểm mới & Lịch sử phiên bản**: Hiện tóm tắt tính năng mới 1 lần sau khi cập nhật và cho phép xem lại lịch sử các phiên bản ngay trong Cài đặt.
+- **Không còn phát chồng tiếng với ứng dụng khác**: Tự động tạm dừng gọn gàng khi bạn mở nhạc/video ở ứng dụng khác hoặc khi có cuộc gọi đến.
+
 ## v0.2.1
 
 ### Thay đổi chính
