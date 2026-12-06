@@ -1,5 +1,45 @@
 # Lịch sử phiên bản BGTube
 
+## v0.4.0
+
+### Tính năng mới nổi bật
+- **Chế độ Trẻ em (BGTube Kid)** ngay đầu menu **Cài đặt**:
+  - Tạo, chỉnh sửa và xóa nhiều hồ sơ riêng cho từng bé (tên gọi, năm sinh, biểu tượng đại diện) hoàn toàn riêng tư trên thiết bị.
+  - Hỗ trợ 2 chế độ lọc độc lập: **Kênh cho phép** (chỉ xem video trong các kênh phụ huynh đã chọn, có sẵn danh sách kênh gợi ý theo độ tuổi, giao diện trang chủ riêng và danh sách xem tiếp an toàn) và **Chặn theo kênh** (tìm kiếm hoặc dán link để chặn sạch kênh không mong muốn khỏi Trang chủ, tìm kiếm và danh sách đề xuất).
+  - Hỗ trợ **chặn video đích danh** (ưu tiên chặn cao nhất), chặn video ngắn (Shorts), giới hạn thời gian xem mỗi ngày và **Nhật ký & Thống kê xem của bé** theo Ngày / 7 ngày / 28 ngày.
+  - Bảo vệ bật/tắt bằng **mã PIN 6 số**, kèm cơ chế hỗ trợ đặt lại mã PIN khi quên mật khẩu.
+- **Sao lưu & Khôi phục toàn bộ dữ liệu (`.bgtube`)** trong **Cài đặt → Bộ nhớ & Hiệu năng**:
+  - Sao lưu gọn toàn bộ video đã lưu, danh sách phát, lịch sử xem/tìm kiếm, thống kê, hồ sơ & danh sách kênh Trẻ em, cài đặt và biểu tượng màn hình chính vào 1 tệp duy nhất mà không cần tài khoản đăng nhập.
+  - Hỗ trợ **Sao lưu ra tệp** hoặc **Sao lưu & Chia sẻ ngay** (gửi qua Zalo, Drive, máy mới hoặc màn hình ô tô), tùy chọn đặt **mật khẩu bảo vệ**.
+  - Khi khôi phục, hiển thị bảng xem trước đầy đủ nội dung bản sao lưu để chọn **Gộp dữ liệu** hoặc **Ghi đè toàn bộ** (yêu cầu mã PIN phụ huynh khi chế độ Trẻ em đang bật).
+- **Tạo biểu tượng màn hình chính tùy chỉnh (Shortcut)** trong **Cài đặt**:
+  - Chọn ảnh bất kỳ từ thiết bị, đặt tên hiển thị tùy ý, xem trước trực tiếp (căn vừa hoặc lấp đầy khung) và ghim/cập nhật lối tắt mở ứng dụng ngay ngoài màn hình chính.
+
+### Nâng cấp trải nghiệm xem video & Thuyết minh
+- **Nâng cấp Thuyết minh video tải cuốn chiếu thông minh & giọng đọc tự nhiên hơn**:
+  - Nạp nhanh đoạn mở đầu để phát gần như ngay lập tức, tự động tải nối tiếp mượt mà theo tiến độ xem; khi tua đến đoạn chưa tải sẽ tự tạm dừng kèm thanh tiến độ gọn để tải nhanh vùng quanh mốc tua rồi phát tiếp đúng vị trí; tua lùi phát lại ngay lập tức.
+  - Cải thiện chất lượng giọng đọc tự nhiên hơn: lọc từ đệm ngập ngừng, chuyển đổi đơn vị/ký hiệu sang văn nói, ngắt nghỉ lấy hơi hợp lý, cắt khoảng lặng thừa và hạ/nâng âm lượng nền êm ái; hỗ trợ chọn **Giọng Nữ**, **Giọng Nam** chất lượng cao hoặc **Giọng Online**.
+- **Hộp thoại Cài đặt phát video gọn gàng & đồng bộ tốc độ phát hai chiều**:
+  - Gom menu bánh răng trình phát thành một hộp thoại căn giữa màn hình đồng nhất cho cả menu chính và các menu con (**Chất lượng**, **Tốc độ phát**, **Phụ đề**, **Bản âm thanh**), có nút quay lại ngay trong từng menu con.
+  - Đồng bộ tốc độ phát hai chiều giữa trình phát và bảng **Cài đặt tốc độ** của BGTube (hỗ trợ cả tốc độ tùy chỉnh như `2.5×`).
+- **Tối ưu giao diện màn hình ngang & màn hình xem video**:
+  - Tinh chỉnh bố cục gọn đẹp khi xoay ngang (điện thoại, máy tính bảng, màn hình ô tô) cho chế độ Trẻ em, màn hình xem chia đôi (hỗ trợ vuốt xuống thu nhỏ ngay cột phát), tìm kiếm, mini-player và hộp thoại nhập mã PIN phụ huynh không cần cuộn.
+  - Ẩn gọn các nút/thẻ quảng bá thừa, hiển thị rõ tên kênh cạnh ảnh đại diện và ẩn hoàn toàn video ngắn (Shorts) trên Trang chủ, trang xem, trang kênh và tìm kiếm khi bật **Ẩn video ngắn (Shorts)**.
+- **Hoàn thiện phát danh sách Video đã lưu & quay về Trang chủ**:
+  - Giữ cố định bố cục danh sách phát khi chuyển bài, tự động thoát hàng đợi cũ khi mở video khác, hỗ trợ xem đầy đủ danh sách kết hợp (Mix/Playlist) và quay về Trang chủ tức thì không phải tải lại từ đầu.
+
+### Hiệu năng, bộ nhớ & sửa lỗi
+- **Quản lý Bộ nhớ & Hiệu năng** trong **Cài đặt**:
+  - Thêm tùy chọn **Tự dọn bộ nhớ đệm (> 100 MB)** (mặc định bật), hiển thị dung lượng bộ nhớ đệm hiện tại và nút **Dọn bộ nhớ đệm ngay** an toàn (không mất video đã tải, lịch sử hay cài đặt).
+  - Tối ưu mạnh RAM/CPU khi sử dụng dài ngày, tăng độ mượt cuộn danh sách, tải ảnh thu nhỏ nhẹ băng thông hơn và rút gọn dung lượng bộ cài.
+- **Màn hình thông báo mất mạng thân thiện**:
+  - Hiển thị giao diện thông báo đồng bộ Sáng/Tối khi mất kết nối kèm nút **Thử lại** (tự tải lại khi có mạng), mở nhanh **Thư viện** offline và nút **Xem chi tiết** khi cần.
+- **Sửa lỗi & hoàn thiện nhỏ**:
+  - Khắc phục Trang chủ bị trống ở lần cài đặt đầu tiên (hiển thị ngay video gợi ý kèm thanh chủ đề 1 chạm).
+  - Tự động mở bàn phím ngay khi chạm biểu tượng tìm kiếm.
+  - Sửa lỗi nút Phát/Tạm dừng giữa màn hình không phản hồi sau khi thu nhỏ và mở lại video.
+  - Bổ sung hộp thoại giải thích rõ ràng trước khi xin quyền Thông báo cho thanh điều khiển phát trên màn hình khóa.
+
 ## v0.3.0
 
 ### Tính năng & cải tiến mới
