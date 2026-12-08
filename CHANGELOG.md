@@ -1,5 +1,13 @@
 # Lịch sử phiên bản BGTube
 
+## v0.5.0
+
+### Tính năng mới & Cải tiến
+- **Hỗ trợ Android TV / Google TV (chung 1 tệp APK cho Điện thoại, Ô tô/Tablet và TV)**:
+  - Tự động nhận diện TV (hoặc bật thủ công trong **Cài đặt → Giao diện Android TV (5 nút)**) với giao diện tối ưu cho màn hình lớn, điều khiển gọn bằng remote 5 nút, hỗ trợ tìm kiếm giọng nói và đầy đủ **Chế độ Trẻ em (BGTube Kid)**.
+- **Cải tiến giao diện mã PIN 6 số**:
+  - Phân màu trực quan từng bước khi đổi mã PIN (**Vàng cam**: mã cũ · **Xanh dương**: mã mới · **Xanh lá**: xác nhận mã mới) và làm gọn bàn phím số dễ nhìn, dễ bấm hơn.
+
 ## v0.4.1
 
 ### Sửa lỗi & cải tiến
