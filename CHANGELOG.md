@@ -1,5 +1,12 @@
 # Lịch sử phiên bản BGTube
 
+## v0.4.1
+
+### Sửa lỗi & cải tiến
+- **Khắc phục lỗi nút Phát/Tạm dừng giữa video không phản hồi sau khi quay lại từ màn hình chính**:
+  - Sửa triệt để tình trạng khi tắt chế độ tự động PIP, vuốt ra màn hình chính để phát nền rồi mở lại ứng dụng thì nút Phát/Tạm dừng giữa video bị kẹt và bấm không có tác dụng.
+  - Tự động đồng bộ lại trạng thái trình phát ngay khi trở về màn hình xem video để thao tác tạm dừng và phát tiếp luôn phản hồi tức thì.
+
 ## v0.4.0
 
 ### Tính năng mới nổi bật
