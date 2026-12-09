@@ -1,5 +1,14 @@
 # Lịch sử phiên bản BGTube
 
+## v0.6.0
+
+### Tính năng mới & Cải tiến
+- **Giao diện mới gọn đẹp hơn trên cả Nền sáng & Nền tối**: Làm mới toàn bộ mục **Cài đặt**, **Thư viện đã lưu** và **Thống kê** giúp nhìn thoáng, rõ chữ và dễ thao tác hơn.
+- **Bật/tắt nhanh ngay đầu Cài đặt**: Thêm 4 nút tiện ích (*Giao diện tối, Ẩn Shorts, Tự động PIP, Hẹn giờ tắt*) và sắp xếp lại các mục cài đặt gọn gàng, dễ tìm hơn.
+- **Nâng cấp tạo Biểu tượng màn hình chính**: Gọn trong 1 màn hình, hỗ trợ **phóng to, thu nhỏ và kéo chỉnh vị trí ảnh** trực tiếp khi chọn ảnh mới.
+- **Thêm nút Chia sẻ dưới video**: Bấm là gửi nhanh link video sang Zalo, Messenger, Facebook... hoặc sao chép link ngay lập tức; sắp xếp 4 nút thao tác gọn thành 2 hàng cân đối trên điện thoại.
+- **Xem video mượt mà, gọn mắt hơn**: Bấm vào link video hoặc kênh bất kỳ sẽ mở thẳng trong BGTube; xem **Mô tả** và **Bình luận** rõ ràng hơn.
+
 ## v0.5.0
 
 ### Tính năng mới & Cải tiến
