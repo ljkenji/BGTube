@@ -1,5 +1,11 @@
 # Lịch sử phiên bản BGTube
 
+## v0.6.1
+
+### Tính năng mới & Cải tiến
+- **Chống giật video trên TV Box & máy đời cũ**: Tự động nhận diện phần cứng để chặn các định dạng video không có giải mã phần cứng (như AV1), đồng thời bổ sung công tắc **Ưu tiên H.264** kèm chú thích chi tiết trong **Cài đặt → Chất lượng video**.
+- **Hỗ trợ kênh thử nghiệm (Beta) song song**: Cho phép cài đặt và nhận cập nhật riêng cho bản BGTube Beta song song cùng bản chính thức trên cùng thiết bị.
+
 ## v0.6.0
 
 ### Tính năng mới & Cải tiến
