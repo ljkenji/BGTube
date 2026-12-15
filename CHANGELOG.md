@@ -1,5 +1,15 @@
 # Lịch sử phiên bản BGTube
 
+## v0.6.2
+
+### Tính năng mới & Cải tiến
+- **Nâng cấp toàn diện quản lý & giao diện Danh sách phát (Playlist)**:
+  - Hỗ trợ **đổi tên danh sách phát** và **sắp xếp lại thứ tự bài** trong Chi tiết Playlist (bật chế độ *Sắp xếp* để kéo-thả hoặc bấm nút lên/xuống tiện lợi trên màn hình ô tô/tablet).
+  - Nâng cấp hộp thoại **+ Thêm video vào playlist**: chọn/bỏ chọn trực tiếp tại chỗ không nhấp nháy, giữ nguyên vị trí cuộn, có ô tìm kiếm và lọc nhanh (*Tất cả / Đã lưu / Đã tải*).
+  - Hiển thị **ảnh bìa đại diện từ bài đầu tiên** cho từng Playlist (bao gồm thẻ Playlist trên Android TV).
+  - Đồng bộ giao diện Sáng/Tối gọn gàng hơn cho các bảng hàng đợi khi đang phát (1 hàng điều khiển gọn, nút **Thu gọn** trên màn hình dọc) và tự cập nhật hàng đợi đang phát khi chỉnh sửa trong Thư viện.
+- **Sửa lỗi lưu nhầm tiêu đề khi bấm Lưu video nhanh**: Tự động lấy đúng tiêu đề video từ trang phát và tự phục hồi tiêu đề thật cho các video từng lưu thiếu tên khi mở xem lại.
+
 ## v0.6.1
 
 ### Tính năng mới & Cải tiến
