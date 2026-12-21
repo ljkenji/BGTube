@@ -1,5 +1,27 @@
 # Lịch sử phiên bản BGTube
 
+## v0.7.0
+
+### Tính năng mới & Cải tiến
+- **Hỗ trợ Android Auto trên màn hình ô tô**:
+  - Giao diện Trang chủ thiết kế riêng cho màn hình xe hơi với lưới video 16:9 cỡ lớn, đầy đủ các mục **Trang chủ**, **Lịch sử**, **Danh sách phát**, **Offline**, công tắc **Ẩn Shorts**, hàng **Chip chủ đề** và **Tìm kiếm** (hỗ trợ giọng nói).
+  - **5 chế độ khung phát video linh hoạt** (**Toàn màn hình**, **Trái**, **Phải**, **Trên**, **Dưới**) chuyển đổi mượt mà không tải lại video, kèm thanh điều khiển **HUD cỡ lớn dễ bấm** (thanh tua dày, `-10s/+10s`, tốc độ, chất lượng, hẹn giờ tắt, tự phát tiếp, tự ẩn sau 6 giây) và nút **`✕ Đóng`** thoát trình phát về Trang chủ.
+  - **Hỗ trợ Coolwalk chạy song song Google Maps**: giữ thẻ điều khiển **BGTube** ở ô bên phải khi dẫn đường và đồng bộ phím điều khiển trên vô lăng.
+  - **Chế độ Trẻ em (Kid Mode) đầy đủ trên ô tô**: bật nhanh trên thanh trên cùng, hiển thị thời gian xem còn lại, lọc kênh cho phép & khóa tìm kiếm đồng bộ với điện thoại, màn hình khóa hết giờ/giờ ngủ và bàn phím **PIN phụ huynh 6 số** cỡ lớn.
+- **Tự động bỏ qua đoạn Nhà tài trợ**:
+  - Tự động tua qua đoạn quảng cáo nhà tài trợ trong video (mặc định bật, có công tắc bật/tắt trong **Cài đặt**), **giữ nguyên hoàn toàn phần intro và đoạn mở đầu MV ca nhạc**.
+  - Hiển thị **vạch màu xanh lá** đánh dấu đoạn nhà tài trợ trực tiếp trên thanh tiến trình (Điện thoại, Android TV, Ô tô và Android Auto), kèm nút **`Hoàn tác`** trên thông báo để quay lại ngay nếu muốn xem tiếp.
+  - Hỗ trợ nhận diện thêm các **chương video (Chapters)** có tiêu đề *Nhà tài trợ / Tài trợ / Sponsor* cho các video Việt Nam chưa có dữ liệu cộng đồng.
+- **Làm sạch trải nghiệm mở app lần đầu & Lọc nội dung an toàn**:
+  - Chủ động hiển thị **Trang chủ sạch theo chủ đề của BGTube** ở lần mở đầu tiên sau khi cài mới (khi chưa đăng nhập), tự quay về trang chủ bình thường từ lần mở thứ 2 trở đi và không ảnh hưởng người dùng nâng cấp; bổ sung tùy chọn **"Luôn dùng Trang chủ sạch BGTube"** trong Cài đặt.
+  - Bật mặc định **Ẩn Shorts** cho người dùng cài mới (giữ nguyên cài đặt của người dùng cũ) và tăng cường lọc Shorts trên Android TV / ô tô.
+  - Bổ sung tùy chọn **Lọc nội dung an toàn** (mặc định bật cho cài mới, có công tắc bật/tắt trong Cài đặt) giúp hạn chế video nhạy cảm/18+.
+- **Mặc định chặn mục Chơi game (Playables)**:
+  - Ẩn và ngăn mở kho mini-game trực tuyến bên trong ứng dụng trong khi vẫn xem video Gaming bình thường (mặc định bật, có công tắc bật/tắt trong Cài đặt).
+- **Sửa lỗi Phụ đề (CC) & Hình trong hình (PiP)**:
+  - Khắc phục triệt để lỗi bấm đổi ngôn ngữ phụ đề hoặc bật dịch tự động bị tự tắt (*"Subtitles/CC turned off"*).
+  - Khắc phục lỗi video bị dừng ngay khi thu nhỏ ra PiP và lỗi bấm Phát lại chỉ chạy vài giây rồi tự dừng; đảm bảo bấm **`X`** đóng PiP dừng sạch và vẫn tôn trọng hết giờ Chế độ Trẻ em / hẹn giờ tắt / phát trên ô tô.
+
 ## v0.6.2
 
 ### Tính năng mới & Cải tiến
